@@ -36,10 +36,8 @@ public class SearchWord {
 								prefixWord = "";
 							}
 							getFiles.add(doc.getName() + " - " + prefixWord + " " + keyword + "...");
-							break;
 						}
 					}
-					break;
 				}
 			}
 		}
